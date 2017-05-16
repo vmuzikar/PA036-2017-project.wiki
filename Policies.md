@@ -15,7 +15,7 @@ Table owner bypass RLS on default (when there is no force turned on). When table
 Possible security issues on inserts to table with unique attribute. When try to insert unique value (eg. some primary key) that already exists, error is shown - "duplicate key value violates unique constraint"
 
 ## Performance
-Pretty good
+More can be seen in results.
 
 ## Links
 [PostgreSQL documentation - row security policies](https://www.postgresql.org/docs/9.5/static/ddl-rowsecurity.html)
